@@ -1,4 +1,4 @@
-# API Infrastructure
+# Infrastructure
 
 ## Option 1
 **Using AWS Gateway API, AWS Lambda, AWS S3**
