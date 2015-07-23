@@ -12,7 +12,7 @@ All services are developed with nodejs.
 
 ### Cons
 * Cannot throttle per API Key
-* Cannot configure environment variables - mainly used for configs
+* Cannot configure environment variables for lambda functions
 
 ### Pros
 * Auto SDK generation - Android, IOS, Javascript
