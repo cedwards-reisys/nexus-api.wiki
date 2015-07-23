@@ -1,6 +1,8 @@
 # API Infrastructure
 
-## Option 1: Using AWS Gateway API, AWS Lambda, AWS S3 
+## Option 1
+**Using AWS Gateway API, AWS Lambda, AWS S3**
+
 ![](https://s3.amazonaws.com/data-act-demo/Data_Act_API_Infrastructure_Proposal.png)
 
 All services are developed with nodejs.  
