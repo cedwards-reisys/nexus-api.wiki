@@ -11,6 +11,7 @@ All services are developed with nodejs.
 * Deployment Service - AWS Lib
 
 ### Cons
+* Relies heavily on AWS
 * API Keys are global and not isolated per API
 * Cannot throttle per API Key
 * Cannot configure environment variables for lambda functions
