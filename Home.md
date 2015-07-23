@@ -11,6 +11,7 @@ All services are developed with nodejs.
 * Deployment Service - AWS Lib
 
 ### Cons
+* API Keys are global and not isolated per API
 * Cannot throttle per API Key
 * Cannot configure environment variables for lambda functions
 
@@ -19,7 +20,7 @@ All services are developed with nodejs.
 * All Managed by AWS - Autoscale and provisioning
 
 ### Supports
-* API key management.  Keys are global to Gateway API
+* API key management
 * API key REST API - Used by Data Act API to register new keys
 * Logging and Metrics via AWS CloudWatch
 * Throttling per API
